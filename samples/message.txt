@@ -1,0 +1,6 @@
+Subject: Final notice for your demo account
+
+This is an urgent message. Your account will be locked within 2 hours.
+Enter your password at http://192.0.2.45/check to continue.
+
+Synthetic training example

@@ -1,0 +1,14 @@
+From: Demo Club Alerts <alerts@club.example>
+To: Student Sample <student@example.org>
+Reply-To: Sample Desk <desk@notice.invalid>
+Subject: Final notice for your demo account
+Date: Sat, 26 Dec 2026 09:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<!doctype html>
+<html><body>
+<p>Your account will be locked within 2 hours.</p>
+<p>Enter your password at <a href="https://notice.invalid/check">https://club.example</a> to continue.</p>
+<p>Synthetic training example.</p>
+</body></html>
